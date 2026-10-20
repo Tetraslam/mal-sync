@@ -213,25 +213,32 @@ class CrunchyrollClient:
     def _refresh_token(self) -> str:
         return token_from_browser(self.browser)
 
-    def _history_page(self, params: dict[str, Any]) -> httpx.Response:
-        response = self.client.get(f"/content/v2/{self.account_id}/watch-history", params=params)
+    def _history_page(self, params: dict[str, Any] | None, path: str = "") -> httpx.Response:
+        response = self.client.get(path or self._history_path(), params=params)
         if response.status_code == 401:
             self._set_token(self._refresh_token())
-            response = self.client.get(
-                f"/content/v2/{self.account_id}/watch-history", params=params
-            )
+            response = self.client.get(path or self._history_path(), params=params)
         return response
+
+    def _history_path(self) -> str:
+        return f"/content/v2/{self.account_id}/watch-history"
 
     def history(self, page_size: int = 100) -> list[HistorySeries]:
         entries: list[HistoryEntry] = []
         page = 1
         cursor = ""
         previous_page_ids: tuple[str, ...] = ()
+        next_page = ""
         while True:
-            params = {"page": page, "page_size": page_size, "locale": "en-US"}
-            if cursor:
-                params["cursor"] = cursor
-            response = self._history_page(params)
+            if next_page:
+                # Crunchyroll's own link to the next page carries an opaque
+                # cursor; numbered pages past the end answer 400.
+                response = self._history_page(None, next_page)
+            else:
+                params = {"page": page, "page_size": page_size, "locale": "en-US"}
+                if cursor:
+                    params["cursor"] = cursor
+                response = self._history_page(params)
             if response.status_code == 401:
                 raise CrunchyrollError(
                     "Crunchyroll rejected the browser session. Reload crunchyroll.com and try again."
@@ -253,10 +260,14 @@ class CrunchyrollClient:
                     "Crunchyroll repeated a history page instead of advancing pagination."
                 )
             entries.extend(entry for item in items if (entry := parse_history_item(item)))
-            next_cursor = str(
-                payload.get("next_cursor") or payload.get("meta", {}).get("next_cursor") or ""
-            )
-            if not items or (not next_cursor and len(items) < page_size):
+            meta = payload.get("meta") or {}
+            next_page = str(meta.get("next_page") or "")
+            next_cursor = str(payload.get("next_cursor") or meta.get("next_cursor") or "")
+            if not items:
+                break
+            if "next_page" in meta and not next_page:
+                break
+            if not next_page and not next_cursor and len(items) < page_size:
                 break
             previous_page_ids = page_ids
             cursor = next_cursor

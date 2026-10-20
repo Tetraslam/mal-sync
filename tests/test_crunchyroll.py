@@ -96,3 +96,31 @@ def test_history_is_aggregated_per_season() -> None:
     assert len(result) == 1
     assert result[0].episodes_watched == 5
     assert result[0].last_watched_at == "2026-01-02"
+
+
+def test_history_follows_next_page_links() -> None:
+    token = token_with({"account_id": "acct", "exp": 4102444800})
+    pages = {
+        "1": {
+            "data": [{"id": "a"}],
+            "meta": {"next_page": "/content/v2/acct/watch-history?page=CURSOR&page_size=1"},
+        },
+        "CURSOR": {"data": [{"id": "b"}], "meta": {"next_page": "", "prev_page": "x"}},
+    }
+    requests: list[httpx.Request] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        requests.append(request)
+        page = request.url.params.get("page", "")
+        if page not in pages:
+            return httpx.Response(400, request=request)
+        return httpx.Response(200, json=pages[page], request=request)
+
+    client = CrunchyrollClient(
+        token,
+        client=httpx.Client(
+            transport=httpx.MockTransport(handler), base_url="https://www.crunchyroll.com"
+        ),
+    )
+    client.history(page_size=1)
+    assert [r.url.params.get("page") for r in requests] == ["1", "CURSOR"]

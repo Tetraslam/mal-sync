@@ -4,6 +4,7 @@ import secrets
 import threading
 import time
 import webbrowser
+from dataclasses import replace
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 from typing import Any
@@ -192,6 +193,16 @@ class MalClient:
             raise
         nodes = [item["node"] for item in response.json().get("data", [])]
         return rank_candidates(title, nodes)
+
+    def anime(self, anime_id: int) -> MalCandidate:
+        response = self._request(
+            "GET",
+            f"https://api.myanimelist.net/v2/anime/{anime_id}",
+            params={"fields": "alternative_titles,num_episodes,media_type,status"},
+        )
+        node = response.json()
+        # The source named this exact entry, so it is selected regardless of title.
+        return replace(rank_candidates(str(node.get("title", "")), [node])[0], score=1.0)
 
     def anime_list(self) -> dict[int, MalListEntry]:
         url = "https://api.myanimelist.net/v2/users/@me/animelist"

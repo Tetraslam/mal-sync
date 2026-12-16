@@ -1,0 +1,193 @@
+{
+  "Items": [
+    {
+      "Name": "The Rise of Voltron",
+      "Id": "1d8227c6780b683f99af3700554470da",
+      "Type": "Episode",
+      "SeriesName": "Voltron: Legendary Defender",
+      "SeriesId": "cf3013f2233c08ea8eb4fd80a64985f4",
+      "SeasonId": "82739c6f8dad51f3677d2cf3f24078e9",
+      "SeasonName": "Season 1",
+      "ParentIndexNumber": 1,
+      "IndexNumber": 1,
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 6,
+        "Played": true,
+        "LastPlayedDate": "2026-08-22T21:23:29.8432946Z"
+      }
+    },
+    {
+      "Name": "Deep Blue",
+      "Id": "04d7bff582d95df76d512eb27a844281",
+      "Type": "Episode",
+      "SeriesName": "Grand Blue Dreaming",
+      "SeriesId": "92cdd5380cc857096f25a7f0d82b34e5",
+      "SeasonId": "95edea45762278c052c1f5857fba42c7",
+      "SeasonName": "Season 1",
+      "ParentIndexNumber": 1,
+      "IndexNumber": 1,
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 6,
+        "Played": true,
+        "LastPlayedDate": "2026-09-02T05:30:42.8769254Z"
+      }
+    },
+    {
+      "Name": "Underwater",
+      "Id": "f0c829d134e05e6b460ef9c146c002c5",
+      "Type": "Episode",
+      "SeriesName": "Grand Blue Dreaming",
+      "SeriesId": "92cdd5380cc857096f25a7f0d82b34e5",
+      "SeasonId": "95edea45762278c052c1f5857fba42c7",
+      "SeasonName": "Season 1",
+      "ParentIndexNumber": 1,
+      "IndexNumber": 2,
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 3,
+        "Played": true,
+        "LastPlayedDate": "2026-09-02T05:59:32.4253564Z"
+      }
+    },
+    {
+      "Name": "A New World",
+      "Id": "351ff201cc760f739075d22fb4d147e0",
+      "Type": "Episode",
+      "SeriesName": "Grand Blue Dreaming",
+      "SeriesId": "92cdd5380cc857096f25a7f0d82b34e5",
+      "SeasonId": "95edea45762278c052c1f5857fba42c7",
+      "SeasonName": "Season 1",
+      "ParentIndexNumber": 1,
+      "IndexNumber": 3,
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 2,
+        "Played": true,
+        "LastPlayedDate": "2026-09-02T06:30:18.1242689Z"
+      }
+    },
+    {
+      "Name": "The Male Beauty Pageant",
+      "Id": "290fa34e30e57846210461a01051a74c",
+      "Type": "Episode",
+      "SeriesName": "Grand Blue Dreaming",
+      "SeriesId": "92cdd5380cc857096f25a7f0d82b34e5",
+      "SeasonId": "95edea45762278c052c1f5857fba42c7",
+      "SeasonName": "Season 1",
+      "ParentIndexNumber": 1,
+      "IndexNumber": 4,
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 4,
+        "Played": true,
+        "LastPlayedDate": "2026-09-02T07:12:05.1348328Z"
+      }
+    },
+    {
+      "Name": "Too Late",
+      "Id": "dab0cb76a6b9930de6f436fccb07b726",
+      "Type": "Episode",
+      "SeriesName": "Grand Blue Dreaming",
+      "SeriesId": "92cdd5380cc857096f25a7f0d82b34e5",
+      "SeasonId": "95edea45762278c052c1f5857fba42c7",
+      "SeasonName": "Season 1",
+      "ParentIndexNumber": 1,
+      "IndexNumber": 5,
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 2,
+        "Played": true,
+        "LastPlayedDate": "2026-09-02T07:28:40.8616809Z"
+      }
+    },
+    {
+      "Name": "First Buddy",
+      "Id": "9687a58af770ae48555c2cf9cf88d2d9",
+      "Type": "Episode",
+      "SeriesName": "Grand Blue Dreaming",
+      "SeriesId": "92cdd5380cc857096f25a7f0d82b34e5",
+      "SeasonId": "95edea45762278c052c1f5857fba42c7",
+      "SeasonName": "Season 1",
+      "ParentIndexNumber": 1,
+      "IndexNumber": 6,
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 3,
+        "Played": true,
+        "LastPlayedDate": "2026-09-02T07:35:20.0742539Z"
+      }
+    },
+    {
+      "Name": "My Senpai Is a Bunny Girl",
+      "Id": "558c0020988e020cd9c26c10b167c8a1",
+      "Type": "Episode",
+      "SeriesName": "Rascal Does Not Dream of Bunny Girl Senpai",
+      "SeriesId": "fc6fc8f58094bd140ef7d822c1ff9c5b",
+      "SeasonId": "42df16a1698b09e35e1fd4ac3db56f81",
+      "SeasonName": "Season 1",
+      "ParentIndexNumber": 1,
+      "IndexNumber": 1,
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 1,
+        "Played": true,
+        "LastPlayedDate": "2026-09-27T02:23:48.987507Z"
+      }
+    },
+    {
+      "Name": "Pilot",
+      "Id": "05af06f158e7df8c4e8aae6d2a7e958a",
+      "Type": "Episode",
+      "SeriesName": "House",
+      "SeriesId": "a501555f856303cf10ae31342f9bfdd5",
+      "SeasonId": "6bafa9f44bb1961bb5e510f47f8c5ce4",
+      "SeasonName": "Season 1",
+      "ParentIndexNumber": 1,
+      "IndexNumber": 1,
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 1,
+        "Played": true,
+        "LastPlayedDate": "2026-11-20T05:03:52.132879Z"
+      }
+    },
+    {
+      "Name": "Paternity",
+      "Id": "5deb7efbde13a3565eefc79738bddc8d",
+      "Type": "Episode",
+      "SeriesName": "House",
+      "SeriesId": "a501555f856303cf10ae31342f9bfdd5",
+      "SeasonId": "6bafa9f44bb1961bb5e510f47f8c5ce4",
+      "SeasonName": "Season 1",
+      "ParentIndexNumber": 1,
+      "IndexNumber": 2,
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 1,
+        "Played": true,
+        "LastPlayedDate": "2026-11-20T06:03:23.3018945Z"
+      }
+    },
+    {
+      "Name": "Occam's Razor",
+      "Id": "4b1e0387a54e27b5d37bd651642e513b",
+      "Type": "Episode",
+      "SeriesName": "House",
+      "SeriesId": "a501555f856303cf10ae31342f9bfdd5",
+      "SeasonId": "6bafa9f44bb1961bb5e510f47f8c5ce4",
+      "SeasonName": "Season 1",
+      "ParentIndexNumber": 1,
+      "IndexNumber": 3,
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 1,
+        "Played": true,
+        "LastPlayedDate": "2026-11-27T07:55:36.2242687Z"
+      }
+    }
+  ],
+  "TotalRecordCount": 11,
+  "StartIndex": 0
+}

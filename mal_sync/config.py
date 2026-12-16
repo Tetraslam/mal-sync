@@ -20,6 +20,15 @@ class Config:
     mal_client_id: str = ""
     mal_client_secret: str = ""
     mal_redirect_uri: str = "http://localhost:8766/callback"
+    jellyfin_url: str = ""
+    jellyfin_api_key: str = ""
+    jellyfin_user: str = ""
+    jellyfin_libraries: tuple[str, ...] = ()
+
+
+def library_names(value: Any) -> tuple[str, ...]:
+    names = value.split(",") if isinstance(value, str) else value or []
+    return tuple(name.strip() for name in names if str(name).strip())
 
 
 def load_config(path: Path = CONFIG_PATH) -> Config:
@@ -45,10 +54,22 @@ def load_config(path: Path = CONFIG_PATH) -> Config:
             "MAL_REDIRECT_URI",
             values.get("mal_redirect_uri", "http://localhost:8766/callback"),
         ).strip(),
+        jellyfin_url=os.environ.get("JELLYFIN_URL", values.get("jellyfin_url", ""))
+        .strip()
+        .rstrip("/"),
+        jellyfin_api_key=os.environ.get(
+            "JELLYFIN_API_KEY", values.get("jellyfin_api_key", "")
+        ).strip(),
+        jellyfin_user=os.environ.get("JELLYFIN_USER", values.get("jellyfin_user", "")).strip(),
+        jellyfin_libraries=library_names(
+            os.environ.get("JELLYFIN_LIBRARIES", values.get("jellyfin_libraries", []))
+        ),
     )
     return Config(
         **{
-            name: "" if value.lower().startswith(PLACEHOLDER_PREFIXES) else value
+            name: ""
+            if isinstance(value, str) and value.lower().startswith(PLACEHOLDER_PREFIXES)
+            else value
             for name, value in config.__dict__.items()
         }
     )
@@ -65,6 +86,10 @@ def write_example_config(path: Path = CONFIG_PATH) -> None:
                 "mal_client_id": "your MAL API client ID",
                 "mal_client_secret": "your MAL API client secret",
                 "mal_redirect_uri": "http://localhost:8766/callback",
+                "jellyfin_url": "optional; your Jellyfin server URL",
+                "jellyfin_api_key": "optional; a Jellyfin API key",
+                "jellyfin_user": "optional; your Jellyfin user name",
+                "jellyfin_libraries": [],
             },
             indent=2,
         )

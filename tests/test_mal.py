@@ -72,3 +72,24 @@ def test_edge_redirect_is_retried(monkeypatch: pytest.MonkeyPatch) -> None:
     assert client_with(handler).search("valid title") == []
     assert calls == 2
     assert delays == [5]
+
+
+def test_anime_by_id_is_a_certain_candidate() -> None:
+    def handler(request: httpx.Request) -> httpx.Response:
+        assert request.url.path == "/v2/anime/37105"
+        return httpx.Response(
+            200,
+            json={
+                "id": 37105,
+                "title": "Grand Blue",
+                "alternative_titles": {"en": "Grand Blue Dreaming", "synonyms": []},
+                "num_episodes": 12,
+                "media_type": "tv",
+                "status": "finished_airing",
+            },
+            request=request,
+        )
+
+    candidate = client_with(handler).anime(37105)
+    assert (candidate.id, candidate.num_episodes, candidate.score) == (37105, 12, 1.0)
+    assert candidate.alternative_titles == ("Grand Blue Dreaming",)

@@ -171,8 +171,8 @@ def aggregate_history(entries: Iterable[HistoryEntry]) -> list[HistorySeries]:
         key = (entry.series_id, entry.season_title)
         previous = grouped.get(key)
         grouped[key] = HistorySeries(
-            crunchyroll_id=entry.series_id,
-            crunchyroll_title=entry.series_title,
+            series_id=entry.series_id,
+            title=entry.series_title,
             season_title=entry.season_title,
             episodes_watched=max(
                 entry.episode_number, previous.episodes_watched if previous else 0

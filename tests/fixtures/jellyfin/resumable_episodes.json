@@ -1,0 +1,60 @@
+{
+  "Items": [
+    {
+      "Name": "I Was Stolen Away",
+      "Id": "a61b7a41a3199365654aecbdd40e19fd",
+      "Type": "Episode",
+      "SeriesName": "The Dangers in My Heart",
+      "SeriesId": "d37530caeb8970dfdca0080b5e2a435e",
+      "SeasonId": "1e6e2ad0896f16a0b8d6a8a60352942c",
+      "SeasonName": "Season 1",
+      "ParentIndexNumber": 1,
+      "IndexNumber": 1,
+      "UserData": {
+        "PlayedPercentage": 76.47181259049219,
+        "PlaybackPositionTicks": 10591598400,
+        "PlayCount": 3,
+        "Played": false,
+        "LastPlayedDate": "2026-08-17T00:23:50.0633339Z"
+      }
+    },
+    {
+      "Name": "Live Another Day",
+      "Id": "47a7919da72438526c748a221576b247",
+      "Type": "Episode",
+      "SeriesName": "Lovely Runner",
+      "SeriesId": "082c29711523dbb99cb4cfd4632925be",
+      "SeasonId": "b33a7bb58f4e40b6bcd7919ecdf3ebd1",
+      "SeasonName": "Season 1",
+      "ParentIndexNumber": 1,
+      "IndexNumber": 1,
+      "UserData": {
+        "PlayedPercentage": 66.26871420581999,
+        "PlaybackPositionTicks": 25902690889,
+        "PlayCount": 4,
+        "Played": false,
+        "LastPlayedDate": "2026-08-17T05:45:20.3218012Z"
+      }
+    },
+    {
+      "Name": "eps1.0_hellofriend.mov",
+      "Id": "864d5d5ef2efa5031a1ee7bf1e3f94ad",
+      "Type": "Episode",
+      "SeriesName": "Mr. Robot",
+      "SeriesId": "90494fbc7bcbb5d3db350251d67873e5",
+      "SeasonId": "81cee8f70eb330eb9076679567c70832",
+      "SeasonName": "Season 1",
+      "ParentIndexNumber": 1,
+      "IndexNumber": 1,
+      "UserData": {
+        "PlayedPercentage": 44.261481701095434,
+        "PlaybackPositionTicks": 17243056080,
+        "PlayCount": 1,
+        "Played": false,
+        "LastPlayedDate": "2026-09-02T20:04:15.4277717Z"
+      }
+    }
+  ],
+  "TotalRecordCount": 3,
+  "StartIndex": 0
+}

@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, field
 from typing import Any
 
 
@@ -15,11 +15,18 @@ class HistoryEntry:
 
 @dataclass(frozen=True)
 class HistorySeries:
-    crunchyroll_id: str
-    crunchyroll_title: str
+    series_id: str
+    title: str
     season_title: str
     episodes_watched: int
     last_watched_at: str = ""
+    source: str = "crunchyroll"
+    # A MAL id the source itself vouches for, e.g. from Jellyfin provider ids.
+    mal_id: int | None = None
+    external_ids: dict[str, dict[str, str]] = field(default_factory=dict)
+    notes: tuple[str, ...] = ()
+    # Progress is uncertain enough that the entry must be opted in by hand.
+    needs_review: bool = False
 
 
 @dataclass(frozen=True)

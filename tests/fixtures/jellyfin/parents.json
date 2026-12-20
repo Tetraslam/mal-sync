@@ -1,0 +1,151 @@
+{
+  "Items": [
+    {
+      "Name": "Season 1",
+      "Id": "42df16a1698b09e35e1fd4ac3db56f81",
+      "Type": "Season",
+      "IndexNumber": 1,
+      "SeriesName": "Rascal Does Not Dream of Bunny Girl Senpai",
+      "SeriesId": "fc6fc8f58094bd140ef7d822c1ff9c5b",
+      "ProviderIds": {
+        "Tvdb": "759338"
+      }
+    },
+    {
+      "Name": "Season 1",
+      "Id": "6bafa9f44bb1961bb5e510f47f8c5ce4",
+      "Type": "Season",
+      "IndexNumber": 1,
+      "SeriesName": "House",
+      "SeriesId": "a501555f856303cf10ae31342f9bfdd5",
+      "ProviderIds": {
+        "Tvdb": "5536"
+      }
+    },
+    {
+      "Name": "Season 1",
+      "Id": "82739c6f8dad51f3677d2cf3f24078e9",
+      "Type": "Season",
+      "IndexNumber": 1,
+      "SeriesName": "Voltron: Legendary Defender",
+      "SeriesId": "cf3013f2233c08ea8eb4fd80a64985f4",
+      "ProviderIds": {}
+    },
+    {
+      "Name": "Grand Blue Dreaming",
+      "Id": "92cdd5380cc857096f25a7f0d82b34e5",
+      "Type": "Series",
+      "ProviderIds": {
+        "Imdb": "tt8086718",
+        "Tmdb": "79166",
+        "Tvdb": "343913"
+      }
+    },
+    {
+      "Name": "Season 1",
+      "Id": "95edea45762278c052c1f5857fba42c7",
+      "Type": "Season",
+      "IndexNumber": 1,
+      "SeriesName": "Grand Blue Dreaming",
+      "SeriesId": "92cdd5380cc857096f25a7f0d82b34e5",
+      "ProviderIds": {
+        "Tvdb": "764333"
+      }
+    },
+    {
+      "Name": "House",
+      "Id": "a501555f856303cf10ae31342f9bfdd5",
+      "Type": "Series",
+      "ProviderIds": {
+        "Imdb": "tt0412142",
+        "Tmdb": "1408",
+        "TvRage": "3908",
+        "Tvdb": "73255"
+      }
+    },
+    {
+      "Name": "Voltron: Legendary Defender",
+      "Id": "cf3013f2233c08ea8eb4fd80a64985f4",
+      "Type": "Series",
+      "ProviderIds": {
+        "Imdb": "tt5580664",
+        "Tmdb": "66558",
+        "Tvdb": "307899"
+      }
+    },
+    {
+      "Name": "Rascal Does Not Dream of Bunny Girl Senpai",
+      "Id": "fc6fc8f58094bd140ef7d822c1ff9c5b",
+      "Type": "Series",
+      "ProviderIds": {
+        "Imdb": "tt8993398",
+        "Tmdb": "82739",
+        "Tvdb": "345596"
+      }
+    },
+    {
+      "Name": "Lovely Runner",
+      "Id": "082c29711523dbb99cb4cfd4632925be",
+      "Type": "Series",
+      "ProviderIds": {
+        "Imdb": "tt31324295",
+        "Tmdb": "230923",
+        "Tvdb": "432989"
+      }
+    },
+    {
+      "Name": "Season 1",
+      "Id": "1e6e2ad0896f16a0b8d6a8a60352942c",
+      "Type": "Season",
+      "IndexNumber": 1,
+      "SeriesName": "The Dangers in My Heart",
+      "SeriesId": "d37530caeb8970dfdca0080b5e2a435e",
+      "ProviderIds": {
+        "Tvdb": "2012394"
+      }
+    },
+    {
+      "Name": "Season 1",
+      "Id": "81cee8f70eb330eb9076679567c70832",
+      "Type": "Season",
+      "IndexNumber": 1,
+      "SeriesName": "Mr. Robot",
+      "SeriesId": "90494fbc7bcbb5d3db350251d67873e5",
+      "ProviderIds": {
+        "Tvdb": "606757"
+      }
+    },
+    {
+      "Name": "Mr. Robot",
+      "Id": "90494fbc7bcbb5d3db350251d67873e5",
+      "Type": "Series",
+      "ProviderIds": {
+        "Imdb": "tt4158110",
+        "Tmdb": "62560",
+        "TvRage": "42422",
+        "Tvdb": "289590"
+      }
+    },
+    {
+      "Name": "Season 1",
+      "Id": "b33a7bb58f4e40b6bcd7919ecdf3ebd1",
+      "Type": "Season",
+      "IndexNumber": 1,
+      "SeriesName": "Lovely Runner",
+      "SeriesId": "082c29711523dbb99cb4cfd4632925be",
+      "ProviderIds": {}
+    },
+    {
+      "Name": "The Dangers in My Heart",
+      "Id": "d37530caeb8970dfdca0080b5e2a435e",
+      "Type": "Series",
+      "ProviderIds": {
+        "Imdb": "tt21423786",
+        "Tmdb": "207250",
+        "Tvdb": "422981"
+      }
+    }
+  ],
+  "TotalRecordCount": 14,
+  "StartIndex": 0
+}

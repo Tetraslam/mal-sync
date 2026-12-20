@@ -1,7 +1,7 @@
 [project]
 name = "mal-sync"
 version = "0.1.0"
-description = "Review and sync Crunchyroll watch history to MyAnimeList"
+description = "Review and sync Crunchyroll or Jellyfin watch history to MyAnimeList"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
